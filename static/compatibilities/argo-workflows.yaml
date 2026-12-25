@@ -4,6 +4,78 @@ release_url: https://github.com/argoproj/argo-workflows/releases/tag/v{vsn}
 helm_repository_url: https://argoproj.github.io/argo-helm
 chart_name: argo-workflows
 versions:
+- version: 4.1.8
+  kube: ['1.38', '1.37', '1.36']
+  requirements: []
+  incompatibilities: []
+  summary: null
+  chart_version: 2.0.23
+  images: ['quay.io/argoproj/argo-workflows-crdinstaller:v4.1.8', 'quay.io/argoproj/argocli:v4.1.8',
+    'quay.io/argoproj/workflow-controller:v4.1.8']
+- version: 4.1.7
+  kube: ['1.37', '1.36', '1.35']
+  requirements: []
+  incompatibilities: []
+  summary: null
+  chart_version: 2.0.22
+  images: ['quay.io/argoproj/argo-workflows-crdinstaller:v4.1.7', 'quay.io/argoproj/argocli:v4.1.7',
+    'quay.io/argoproj/workflow-controller:v4.1.7']
+- version: 4.1.6
+  kube: ['1.36', '1.35', '1.34']
+  requirements: []
+  incompatibilities: []
+  summary: null
+  chart_version: 2.0.18
+  images: ['quay.io/argoproj/argo-workflows-crdinstaller:v4.1.6', 'quay.io/argoproj/argocli:v4.1.6',
+    'quay.io/argoproj/workflow-controller:v4.1.6']
+- version: 4.1.5
+  kube: ['1.37', '1.36', '1.35']
+  requirements: []
+  incompatibilities: []
+  summary: null
+  chart_version: 2.0.13
+  images: ['quay.io/argoproj/argo-workflows-crdinstaller:v4.1.5', 'quay.io/argoproj/argocli:v4.1.5',
+    'quay.io/argoproj/workflow-controller:v4.1.5']
+- version: 4.1.4
+  kube: ['1.36', '1.35', '1.34']
+  requirements: []
+  incompatibilities: []
+  summary: null
+  chart_version: 2.0.11
+  images: ['quay.io/argoproj/argo-workflows-crdinstaller:v4.1.4', 'quay.io/argoproj/argocli:v4.1.4',
+    'quay.io/argoproj/workflow-controller:v4.1.4']
+- version: 4.1.3
+  kube: ['1.37', '1.36', '1.35']
+  requirements: []
+  incompatibilities: []
+  summary: null
+  chart_version: 2.0.6
+  images: ['quay.io/argoproj/argo-workflows-crdinstaller:v4.1.3', 'quay.io/argoproj/argocli:v4.1.3',
+    'quay.io/argoproj/workflow-controller:v4.1.3']
+- version: 4.1.0
+  kube: ['1.36', '1.35', '1.34']
+  requirements: []
+  incompatibilities: []
+  summary: null
+  chart_version: 2.0.0
+  images: ['quay.io/argoproj/argo-workflows-crdinstaller:v4.1.0', 'quay.io/argoproj/argocli:v4.1.0',
+    'quay.io/argoproj/workflow-controller:v4.1.0']
+- version: 4.0.7
+  kube: ['1.33', '1.32', '1.31']
+  requirements: []
+  incompatibilities: []
+  summary: null
+  chart_version: 1.0.20
+  images: ['quay.io/argoproj/argocli:v4.0.7', 'quay.io/argoproj/workflow-controller:v4.0.7',
+    'registry.k8s.io/kubectl:v1.36.2']
+- version: 4.0.6
+  kube: ['1.36', '1.35', '1.34']
+  requirements: []
+  incompatibilities: []
+  summary: null
+  chart_version: 1.0.18
+  images: ['quay.io/argoproj/argocli:v4.0.6', 'quay.io/argoproj/workflow-controller:v4.0.6',
+    'registry.k8s.io/kubectl:v1.36.2']
 - version: 4.0.5
   kube: ['1.33', '1.32', '1.31']
   requirements: []
@@ -12,6 +84,14 @@ versions:
   chart_version: 1.0.14
   images: ['quay.io/argoproj/argocli:v4.0.5', 'quay.io/argoproj/workflow-controller:v4.0.5',
     'registry.k8s.io/kubectl:v1.36.1']
+- version: 4.0.4
+  kube: ['1.35', '1.34', '1.33']
+  requirements: []
+  incompatibilities: []
+  summary: null
+  chart_version: 1.0.11
+  images: ['quay.io/argoproj/argocli:v4.0.4', 'quay.io/argoproj/workflow-controller:v4.0.4',
+    'registry.k8s.io/kubectl:v1.36.0']
 - version: 4.0.2
   kube: ['1.33', '1.32', '1.31']
   requirements: []
@@ -20,6 +100,41 @@ versions:
   chart_version: 1.0.4
   images: ['quay.io/argoproj/argocli:v4.0.2', 'quay.io/argoproj/workflow-controller:v4.0.2',
     'registry.k8s.io/kubectl:v1.35.3']
+- version: 3.7.11
+  kube: ['1.35', '1.34', '1.33']
+  requirements: []
+  incompatibilities: []
+  summary: null
+  chart_version: 0.47.5
+  images: ['quay.io/argoproj/argocli:v3.7.11', 'quay.io/argoproj/workflow-controller:v3.7.11']
+- version: 3.7.8
+  kube: ['1.33', '1.32', '1.31']
+  requirements: []
+  incompatibilities: []
+  summary: null
+  chart_version: 0.47.1
+  images: ['quay.io/argoproj/argocli:v3.7.8', 'quay.io/argoproj/workflow-controller:v3.7.8']
+- version: 3.7.7
+  kube: ['1.35', '1.34', '1.33']
+  requirements: []
+  incompatibilities: []
+  summary: null
+  chart_version: 0.47.0
+  images: ['quay.io/argoproj/argocli:v3.7.7', 'quay.io/argoproj/workflow-controller:v3.7.7']
+- version: 3.7.6
+  kube: ['1.33', '1.32', '1.31']
+  requirements: []
+  incompatibilities: []
+  summary: null
+  chart_version: 0.46.3
+  images: ['quay.io/argoproj/argocli:v3.7.6', 'quay.io/argoproj/workflow-controller:v3.7.6']
+- version: 3.7.4
+  kube: ['1.34', '1.33', '1.32']
+  requirements: []
+  incompatibilities: []
+  summary: null
+  chart_version: 0.46.1
+  images: ['quay.io/argoproj/argocli:v3.7.4', 'quay.io/argoproj/workflow-controller:v3.7.4']
 - version: 3.7.0
   kube: ['1.33', '1.32', '1.31']
   requirements: []
@@ -27,6 +142,20 @@ versions:
   summary: null
   chart_version: 0.45.21
   images: ['quay.io/argoproj/argocli:v3.7.0', 'quay.io/argoproj/workflow-controller:v3.7.0']
+- version: 3.6.10
+  kube: ['1.31', '1.30', '1.29', '1.28']
+  requirements: []
+  incompatibilities: []
+  summary: null
+  chart_version: 0.45.20
+  images: ['quay.io/argoproj/argocli:v3.6.10', 'quay.io/argoproj/workflow-controller:v3.6.10']
+- version: 3.6.7
+  kube: ['1.33', '1.32', '1.31']
+  requirements: []
+  incompatibilities: []
+  summary: null
+  chart_version: 0.45.15
+  images: ['quay.io/argoproj/argocli:v3.6.7', 'quay.io/argoproj/workflow-controller:v3.6.7']
 - version: 3.6.5
   kube: ['1.31', '1.30', '1.29', '1.28']
   requirements: []
@@ -110,43 +239,29 @@ versions:
   summary: null
   chart_version: 0.37.1
   images: ['quay.io/argoproj/argocli:v3.5.0', 'quay.io/argoproj/workflow-controller:v3.5.0']
-- version: 3.4.10
-  kube: ['1.28', '1.27', '1.26']
-  requirements: []
-  incompatibilities: []
-  summary: null
-  chart_version: 0.33.1
-  images: ['quay.io/argoproj/argocli:v3.4.10', 'quay.io/argoproj/workflow-controller:v3.4.10']
-- version: 3.4.8
-  kube: ['1.27', '1.26', '1.25']
-  requirements: []
-  incompatibilities: []
-  summary: null
-  chart_version: 0.31.0
-  images: ['quay.io/argoproj/argocli:v3.4.8', 'quay.io/argoproj/workflow-controller:v3.4.8']
 - version: 3.4.0
-  kube: ['1.26', '1.25', '1.24']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary: null
   chart_version: 0.20.0
   images: ['quay.io/argoproj/argocli:v3.4.0', 'quay.io/argoproj/workflow-controller:v3.4.0']
 - version: 3.3.2
-  kube: ['1.26', '1.25', '1.24']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary: null
   chart_version: 0.15.1
   images: ['quay.io/argoproj/argocli:v3.3.2', 'quay.io/argoproj/workflow-controller:v3.3.2']
 - version: 3.2.0
-  kube: ['1.26', '1.25', '1.24']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary: null
   chart_version: 0.8.2
   images: ['quay.io/argoproj/argocli:v3.2.0', 'quay.io/argoproj/workflow-controller:v3.2.0']
 - version: 3.1.5
-  kube: ['1.26', '1.25', '1.24']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary:
